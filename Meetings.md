@@ -1,7 +1,7 @@
 Welcome to the SOEN341 wiki!
 This page will contain information about all the meetings that occurred as well as everyone who showed up.
 
-# Wednesday January 27, 2021 Meeting 1
+# Wednesday, January 27, 2021, Meeting 1
 Start time: 14:00  
 End time: 16:00
 ### Members that attended: 
@@ -11,11 +11,32 @@ Matteo Gisondi
 Joseph Mezzecappa  
 Liam Burchell-Reyes  
   
-### Members that did not attended: 
-Steven Arsan (Was not in the team when meeting occurred)  
+### Members that did not attend: 
+Steven Arsan (Was not in the team when the meeting occurred)  
 
 ### Purpose of meeting:
 -Assigned the roles of each team members
 -created the repo for the project
--gave assignments for next meeting to each member
+-gave assignments for the next meeting to each member
 -discussed which framework to use for the project
+
+# Wednesday, February 03, 2021, Meeting 2
+Start time: 14:00  
+End time: 16:00
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+Steven Arsan
+  
+### Members that did not attend: 
+none 
+
+### Purpose of meeting:
+-Got Steven familiar with the project
+-talked about merging/branching and made sure everyone was comfortable with the idea
+-Built the main webpage and server for the app
+
+
