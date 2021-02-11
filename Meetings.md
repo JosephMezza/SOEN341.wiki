@@ -39,4 +39,21 @@ none
 -talked about merging/branching and made sure everyone was comfortable with the idea
 -Built the main webpage and server for the app
 
+# Wednesday, February 11, 2021, Meeting 3
+Start time: 14:00  
+End time: 15:00
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+Steven Arsan
+  
+### Members that did not attend: 
+none 
+
+### Purpose of meeting:
+-distributed task for sprint 3  
+-discussed availabilities to work for next week
 
