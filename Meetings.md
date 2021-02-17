@@ -15,10 +15,10 @@ Liam Burchell-Reyes
 Steven Arsan (Was not in the team when the meeting occurred)  
 
 ### Purpose of meeting:
--Assigned the roles of each team members
--created the repo for the project
--gave assignments for the next meeting to each member
--discussed which framework to use for the project
+-Assigned the roles of each team members  
+-created the repo for the project  
+-gave assignments for the next meeting to each member  
+-discussed which framework to use for the project  
 
 # Wednesday, February 03, 2021, Meeting 2
 Start time: 14:00  
@@ -35,9 +35,9 @@ Steven Arsan
 none 
 
 ### Purpose of meeting:
--Got Steven familiar with the project
--talked about merging/branching and made sure everyone was comfortable with the idea
--Built the main webpage and server for the app
+-Got Steven familiar with the project  
+-talked about merging/branching and made sure everyone was comfortable with the idea  
+-Built the main webpage and server for the app  
 
 # Wednesday, February 11, 2021, Meeting 3
 Start time: 14:00  
@@ -55,5 +55,27 @@ none
 
 ### Purpose of meeting:
 -distributed task for sprint 3  
--discussed availabilities to work for next week
+-discussed availabilities to work for next week  
+
+
+# Wednesday, February 11, 2021, Meeting 4
+Start time: 12:00  
+End time: 13:00
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+Steven Arsan
+  
+### Members that did not attend: 
+none 
+
+### Purpose of meeting:
+-Dealt with merge conflicts and merged the branches  
+-Everyone discussed the work they did and brought people up to date.  
+-Assigned next task to be done before next meeting  
+
+
 
