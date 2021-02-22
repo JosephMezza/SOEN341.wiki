@@ -77,5 +77,19 @@ none
 -Everyone discussed the work they did and brought people up to date.  
 -Assigned next task to be done before next meeting  
 
+# Monday, February 22, 2021, Meeting 5
+Start time: 17:00 
+End time: 17:45
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+  
+### Members that did not attend: 
+Steven Arsan
 
-
+### Purpose of meeting:
+-Discussed how to proceed with the front-end/back-end synchronization process
+-Role emphasis changed: Alexandru will take a more hands-on role while Liam will take a more administrative/management role
