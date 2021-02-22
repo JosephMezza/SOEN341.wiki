@@ -58,7 +58,7 @@ none
 -discussed availabilities to work for next week  
 
 
-# Wednesday, February 11, 2021, Meeting 4
+# Wednesday, February 17, 2021, Meeting 4
 Start time: 12:00  
 End time: 13:00
 ### Members that attended: 
