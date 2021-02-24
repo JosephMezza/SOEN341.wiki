@@ -93,3 +93,21 @@ Steven Arsan
 ### Purpose of meeting:
 -Discussed how to proceed with the front-end/back-end synchronization process
 -Role emphasis changed: Alexandru will take a more hands-on role while Liam will take a more administrative/management role
+
+# Tuesday, February 23, 2021, Meeting 6
+Start time: 20:00
+End time: 21:XX
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+  
+### Members that did not attend: 
+Steven Arsan
+
+### Purpose of meeting:
+-Discussed how to have the Follow Button for each user edit the database.
+-Joseph explained his work on Travis CI and took us through the process.
+-Did work on synchronizing the front-end and back-end
