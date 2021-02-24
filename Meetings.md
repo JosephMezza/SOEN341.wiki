@@ -96,7 +96,7 @@ Steven Arsan
 
 # Tuesday, February 23, 2021, Meeting 6
 Start time: 20:00
-End time: 21:XX
+End time: 21:00 (work continued later)
 ### Members that attended: 
 Alexandru Bara  
 Jonathan Jong  
