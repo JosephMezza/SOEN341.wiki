@@ -111,3 +111,22 @@ Steven Arsan
 -Discussed how to have the Follow Button for each user edit the database.
 -Joseph explained his work on Travis CI and took us through the process.
 -Did work on synchronizing the front-end and back-end
+
+# Wednesday, February 24, 2021, Meeting 7
+Start time: 12:00
+End time: 12:30
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes
+Steven Arsan
+  
+### Members that did not attend: 
+None
+
+### Purpose of meeting:
+-Update meeting
+-Tasks created for Sprint 3
+-Talked about the current issue of specializing the Home screen based on the currently logged-in user
