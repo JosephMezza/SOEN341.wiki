@@ -130,3 +130,19 @@ None
 -Update meeting
 -Tasks created for Sprint 3
 -Talked about the current issue of specializing the Home screen based on the currently logged-in user
+
+# Wednesday, February 24, 2021, Meeting 8
+Start time: 21:00
+End time: 22:XX
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Liam Burchell-Reyes  
+  
+### Members that did not attend: 
+Steven Arsan
+
+### Purpose of meeting:
+-Met together to work on remaining open issues
