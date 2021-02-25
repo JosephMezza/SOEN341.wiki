@@ -133,7 +133,7 @@ None
 
 # Wednesday, February 24, 2021, Meeting 8
 Start time: 21:00
-End time: 22:XX
+End time: 22:15
 ### Members that attended: 
 Alexandru Bara  
 Jonathan Jong  
