@@ -120,15 +120,15 @@ Alexandru Bara
 Jonathan Jong  
 Matteo Gisondi  
 Joseph Mezzecappa  
-Liam Burchell-Reyes
+Liam Burchell-Reyes  
 Steven Arsan
   
 ### Members that did not attend: 
 None
 
 ### Purpose of meeting:
--Update meeting
--Tasks created for Sprint 3
+-Update meeting  
+-Tasks created for Sprint 3  
 -Talked about the current issue of specializing the Home screen based on the currently logged-in user
 
 # Wednesday, February 24, 2021, Meeting 8
@@ -153,15 +153,15 @@ End time: 12:45
 ### Members that attended: 
 Alexandru Bara  
 Matteo Gisondi  
-Joseph Mezzecappa
-Jonathan Jong
-Liam Burchell-Reyes
+Joseph Mezzecappa  
+Jonathan Jong  
+Liam Burchell-Reyes  
 Steven Arsan
   
 ### Members that did not attend: 
 None
 
 ### Purpose of meeting:
--Updated everyone on work that was done over the break.
--Defined what work was needed to be done for the end of Sprint 3.
+-Updated everyone on work that was done over the break.  
+-Defined what work was needed to be done for the end of Sprint 3.  
 -Split up areas of focus for each team member.
