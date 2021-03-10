@@ -146,3 +146,22 @@ Steven Arsan
 
 ### Purpose of meeting:
 -Met together to work on remaining open issues
+
+# Wednesday, March 10, 2021, Meeting 9
+Start time: 12:00
+End time: 12:45
+### Members that attended: 
+Alexandru Bara  
+Matteo Gisondi  
+Joseph Mezzecappa
+Jonathan Jong
+Liam Burchell-Reyes
+Steven Arsan
+  
+### Members that did not attend: 
+None
+
+### Purpose of meeting:
+-Updated everyone on work that was done over the break.
+-Defined what work was needed to be done for the end of Sprint 3.
+-Split up areas of focus for each team member.
