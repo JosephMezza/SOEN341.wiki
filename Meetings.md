@@ -168,7 +168,7 @@ None
 
 # Wednesday, March 17, 2021, Meeting 9
 Start time: 12:00
-End time: 12:45
+End time: 13:00
 ### Members that attended: 
 Alexandru Bara  
 Joseph Mezzecappa  
