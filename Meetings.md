@@ -165,3 +165,21 @@ None
 -Updated everyone on work that was done over the break.  
 -Defined what work was needed to be done for the end of Sprint 3.  
 -Split up areas of focus for each team member.
+
+# Wednesday, March 17, 2021, Meeting 9
+Start time: 12:00
+End time: 12:45
+### Members that attended: 
+Alexandru Bara  
+Joseph Mezzecappa  
+Jonathan Jong  
+Liam Burchell-Reyes  
+  
+### Members that did not attend: 
+Matteo Gisondi  
+Steven Arsan
+
+### Purpose of meeting:
+-Updated everyone on work that was done.  
+-Defined work to be done by the deadline.  
+-Bugfixing and minor updates done.
