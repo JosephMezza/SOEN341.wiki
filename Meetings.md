@@ -166,7 +166,7 @@ None
 -Defined what work was needed to be done for the end of Sprint 3.  
 -Split up areas of focus for each team member.
 
-# Wednesday, March 17, 2021, Meeting 9
+# Wednesday, March 17, 2021, Meeting 10
 Start time: 12:00
 End time: 13:00
 ### Members that attended: 
@@ -183,3 +183,23 @@ Steven Arsan
 -Updated everyone on work that was done.  
 -Defined work to be done by the deadline.  
 -Bugfixing and minor updates done.
+
+# Wednesday, March 24, 2021, Meeting 11
+Start time: 12:00
+End time: 13:00
+### Members that attended: 
+Alexandru Bara  
+Jonathan Jong  
+Liam Burchell-Reyes  
+Matteo Gisondi  
+  
+### Members that did not attend: 
+Joseph Mezzecappa  
+Steven Arsan
+
+### Purpose of meeting:
+-Updated people on what work had been done in the past week.  
+-Made an email for our project.  
+-Talked about how we will implement sending emails.
+-Talked about our plans for switching to our database.
+-Talked about how we will deal with our current open issues.
