@@ -78,7 +78,7 @@ none
 -Assigned next task to be done before next meeting  
 
 # Monday, February 22, 2021, Meeting 5
-Start time: 17:00 
+Start time: 17:00  
 End time: 17:45
 ### Members that attended: 
 Alexandru Bara  
@@ -95,7 +95,7 @@ Steven Arsan
 -Role emphasis changed: Alexandru will take a more hands-on role while Liam will take a more administrative/management role
 
 # Tuesday, February 23, 2021, Meeting 6
-Start time: 20:00
+Start time: 20:00  
 End time: 21:00 (work continued later)
 ### Members that attended: 
 Alexandru Bara  
@@ -113,7 +113,7 @@ Steven Arsan
 -Did work on synchronizing the front-end and back-end
 
 # Wednesday, February 24, 2021, Meeting 7
-Start time: 12:00
+Start time: 12:00  
 End time: 12:30
 ### Members that attended: 
 Alexandru Bara  
@@ -132,7 +132,7 @@ None
 -Talked about the current issue of specializing the Home screen based on the currently logged-in user
 
 # Wednesday, February 24, 2021, Meeting 8
-Start time: 21:00
+Start time: 21:00  
 End time: 22:15
 ### Members that attended: 
 Alexandru Bara  
@@ -148,7 +148,7 @@ Steven Arsan
 -Met together to work on remaining open issues
 
 # Wednesday, March 10, 2021, Meeting 9
-Start time: 12:00
+Start time: 12:00  
 End time: 12:45
 ### Members that attended: 
 Alexandru Bara  
@@ -167,7 +167,7 @@ None
 -Split up areas of focus for each team member.
 
 # Wednesday, March 17, 2021, Meeting 10
-Start time: 12:00
+Start time: 12:00  
 End time: 13:00
 ### Members that attended: 
 Alexandru Bara  
@@ -185,7 +185,7 @@ Steven Arsan
 -Bugfixing and minor updates done.
 
 # Wednesday, March 24, 2021, Meeting 11
-Start time: 12:00
+Start time: 12:00  
 End time: 13:00
 ### Members that attended: 
 Alexandru Bara  
@@ -203,3 +203,23 @@ Steven Arsan
 -Talked about how we will implement sending emails.
 -Talked about our plans for switching to our database.
 -Talked about how we will deal with our current open issues.
+
+# Wednesday, March 31, 2021, Meeting 12
+Start time: 12:00  
+End time: 13:25
+### Members that attended: 
+Alexandru Bara  
+Liam Burchell-Reyes  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Jonathan Jong  
+Steven Arsan
+  
+### Members that did not attend: 
+None
+
+### Purpose of meeting:
+-Updated people on what work had been done in the past week.  
+-Talked about how expected future merge conflicts will be dealt with (when merging for the database changes).  
+-Discussed last sprint and how we lost marks.  
+-Discussed how we should attempt to finish the project for next week so that the last week can be used for crisis management and for writing the report.
