@@ -223,3 +223,22 @@ None
 -Talked about how expected future merge conflicts will be dealt with (when merging for the database changes).  
 -Discussed last sprint and how we lost marks.  
 -Discussed how we should attempt to finish the project for next week so that the last week can be used for crisis management and for writing the report.
+
+# Wednesday, April 7, 2021, Meeting 13
+Start time: 12:00  
+End time: 12:45
+### Members that attended: 
+Alexandru Bara  
+Liam Burchell-Reyes  
+Matteo Gisondi  
+Joseph Mezzecappa  
+Jonathan Jong  
+Steven Arsan
+  
+### Members that did not attend: 
+None
+
+### Purpose of meeting:
+-Updated people on what work had been done in the past week.  
+-Planned how to handle the presentation, how the slides will be made and how the script will be written.
+-Talked about more CI tests.
