@@ -8,7 +8,7 @@ End time: 16:00
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
   
 ### Members that did not attend: 
@@ -27,7 +27,7 @@ End time: 16:00
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
 Steven Arsan
   
@@ -46,7 +46,7 @@ End time: 15:00
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
 Steven Arsan
   
@@ -65,7 +65,7 @@ End time: 13:00
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
 Steven Arsan
   
@@ -84,7 +84,7 @@ End time: 17:45
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
   
 ### Members that did not attend: 
@@ -101,7 +101,7 @@ End time: 21:00 (work continued later)
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
   
 ### Members that did not attend: 
@@ -119,7 +119,7 @@ End time: 12:30
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
 Steven Arsan
   
@@ -138,7 +138,7 @@ End time: 22:15
 Alexandru Bara  
 Jonathan Jong  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Liam Burchell-Reyes  
   
 ### Members that did not attend: 
@@ -153,7 +153,7 @@ End time: 12:45
 ### Members that attended: 
 Alexandru Bara  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Jonathan Jong  
 Liam Burchell-Reyes  
 Steven Arsan
@@ -171,7 +171,7 @@ Start time: 12:00
 End time: 13:00
 ### Members that attended: 
 Alexandru Bara  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Jonathan Jong  
 Liam Burchell-Reyes  
   
@@ -194,7 +194,7 @@ Liam Burchell-Reyes
 Matteo Gisondi  
   
 ### Members that did not attend: 
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Steven Arsan
 
 ### Purpose of meeting:
@@ -211,7 +211,7 @@ End time: 13:25
 Alexandru Bara  
 Liam Burchell-Reyes  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Jonathan Jong  
 Steven Arsan
   
@@ -231,7 +231,7 @@ End time: 12:45
 Alexandru Bara  
 Liam Burchell-Reyes  
 Matteo Gisondi  
-Joseph Mezzecappa  
+Joseph Mezzacappa  
 Jonathan Jong  
 Steven Arsan
   
@@ -242,3 +242,23 @@ None
 -Updated people on what work had been done in the past week.  
 -Planned how to handle the presentation, how the slides will be made and how the script will be written.
 -Talked about more CI tests.
+
+# Wednesday, April 14, 2021, Meeting 14
+Start time: 12:30  
+End time: 13:30
+### Members that attended: 
+Alexandru Bara  
+Liam Burchell-Reyes  
+Matteo Gisondi  
+Joseph Mezzacappa  
+Jonathan Jong  
+Steven Arsan
+  
+### Members that did not attend: 
+None
+
+### Purpose of meeting:
+-Talked about the latest merge.
+-Tested code and found a few bugs.
+-Talked about remaining issues and closed issues that were complete.
+-Discussed the presentation and script.
